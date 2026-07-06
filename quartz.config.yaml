@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: nsavyts.github.io/quartz
+  baseUrl: nsavyts.github.io
   ignorePatterns:
     - private
     - templates
